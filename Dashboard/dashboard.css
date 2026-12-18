@@ -1,0 +1,166 @@
+
+
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+    color: #1e293b;
+}
+
+
+/* Navbar */
+.navbar {
+    padding: 16px 0;
+    background: linear-gradient(135deg, #172554, #1e40af) !important;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.navbar-nav {
+    gap: 5px;
+}
+
+.nav-link {
+    color: #dbeafe !important;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 9px 12px !important;
+    border-radius: 6px;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    background-color: #3b82f6;
+    color: white !important;
+}
+
+
+/* Welcome Section */
+main {
+    padding-bottom: 50px;
+}
+
+main h1 {
+    font-size: 30px;
+    font-weight: 700;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+main p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+/* Statistics Cards */
+.card {
+    border: none;
+    border-radius: 14px;
+    background-color: white;
+    min-height: 130px;
+    transition: 0.3s ease;
+    border-left: 5px solid #2563eb;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.12) !important;
+}
+
+.card h5 {
+    color: #64748b;
+    font-size: 15px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.card h2 {
+    color: #1e40af;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+
+/* Recent Activities */
+section h3 {
+    font-size: 22px;
+    font-weight: 600;
+    color: #172554;
+    margin-bottom: 20px;
+}
+
+.table-responsive {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.table {
+    margin-bottom: 0;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #172554;
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 15px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    color: #475569;
+    font-size: 13px;
+    padding: 14px;
+}
+
+.table tbody tr:hover {
+    background-color: #eff6ff;
+}
+
+
+/* Responsive Design */
+@media (max-width: 991px) {
+    .navbar-nav {
+        padding-top: 15px;
+        gap: 8px;
+    }
+
+    .nav-link {
+        display: inline-block;
+    }
+}
+
+@media (max-width: 576px) {
+    main h1 {
+        font-size: 23px;
+    }
+
+    section h3 {
+        font-size: 19px;
+    }
+
+    .card h2 {
+        font-size: 27px;
+    }
+}
