@@ -17,8 +17,11 @@ console.log(`Total Members`, totalMember);
 let issueBooks = issuedBooks.length;
 console.log(`Total IssueBooks`, issueBooks);
 
+
+
 let availableBooks = TotalBooks - issueBooks;
 console.log("Available Books:", availableBooks);
+
 document.getElementById("availableBooks").textContent = availableBooks;
 
 if (availableBooks > 0) {
@@ -27,7 +30,8 @@ if (availableBooks > 0) {
   document.getElementById("Books-Status").textContent = " No Books  available";
 }
 
-if (issueBooks.length > 0) {
+
+if (issuedBooks.length > 0) {
   issueBooks.forEach(function (item, index) {
     recentActivitiesBody.innerHTML += `
             <tr>
