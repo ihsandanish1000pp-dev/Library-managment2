@@ -1,0 +1,52 @@
+// alert("hello");
+
+// Get data from LocalStorage
+
+let books = JSON.parse(localStorage.getItem("books")) || [];
+
+let members = JSON.parse(localStorage.getItem("members")) || [];
+
+let issuedBooks = JSON.parse(localStorage.getItem("issuedBooks")) || [];
+
+let TotalBooks = books.length;
+console.log("Total Books:", TotalBooks);
+
+let totalMember = members.length;
+console.log(`Total Members`, totalMember);
+
+let issueBooks = issuedBooks.length;
+console.log(`Total IssueBooks`, issueBooks);
+
+let availableBooks = TotalBooks - issueBooks;
+console.log("Available Books:", availableBooks);
+document.getElementById("availableBooks").textContent = availableBooks;
+
+if (availableBooks > 0) {
+  document.getElementById("Books-Status").textContent = "Books Are available";
+} else {
+  document.getElementById("Books-Status").textContent = " No Books  available";
+}
+
+if (issueBooks.length > 0) {
+  issueBooks.forEach(function (item, index) {
+    recentActivitiesBody.innerHTML += `
+            <tr>
+                <td>${index + 1}</td>
+                <td>${item.bookName}</td>
+                <td>${item.memberName}</td>
+                <td>${item.issueDate}</td>
+                <td>${item.returnDate}</td>
+                <td>${item.status}</td>
+            </tr>
+        `;
+  });
+}
+
+document.getElementById("totalBooks").textContent = TotalBooks;
+document.getElementById("issuedBooks").textContent = issueBooks;
+document.getElementById("totalMembers").textContent = totalMember;
+
+// Check data
+console.log("Books:", books);
+console.log("Members:", members);
+console.log("Issued Books:", issuedBooks);
