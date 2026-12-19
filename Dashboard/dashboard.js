@@ -17,8 +17,6 @@ console.log(`Total Members`, totalMember);
 let issueBooks = issuedBooks.length;
 console.log(`Total IssueBooks`, issueBooks);
 
-
-
 let availableBooks = TotalBooks - issueBooks;
 console.log("Available Books:", availableBooks);
 
@@ -29,7 +27,6 @@ if (availableBooks > 0) {
 } else {
   document.getElementById("Books-Status").textContent = " No Books  available";
 }
-
 
 if (issuedBooks.length > 0) {
   issueBooks.forEach(function (item, index) {
@@ -44,6 +41,33 @@ if (issuedBooks.length > 0) {
             </tr>
         `;
   });
+}
+
+// Get Recent Books Table
+let recentBooksBody = document.getElementById("recentBooksBody");
+
+// Display Recent Books
+if (books.length > 0) {
+  recentBooksBody.innerHTML = "";
+
+  books.forEach(function (item, index) {
+    recentBooksBody.innerHTML += `
+      <tr>
+        <td>${index + 1}</td>
+        <td>${item.BookName}</td>
+        <td>${item.authorName}</td>
+        <td>${item.category}</td>
+        <td>${item.isbn}</td>
+        <td>${item.quantity}</td>
+      </tr>
+    `;
+  });
+} else {
+  recentBooksBody.innerHTML = `
+    <tr>
+      <td colspan="6" class="text-center">No books available</td>
+    </tr>
+  `;
 }
 
 document.getElementById("totalBooks").textContent = TotalBooks;
