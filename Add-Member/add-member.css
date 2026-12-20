@@ -1,0 +1,213 @@
+
+/* =========================
+   General Styling
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f3f5fb;
+    color: #1e293b;
+    min-height: 100vh;
+}
+
+
+/* =========================
+   Navbar
+========================= */
+
+.navbar {
+    background: #111827 !important;
+    padding: 16px 0;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+}
+
+.navbar-brand {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+
+.nav-link {
+    font-size: 14px;
+    font-weight: 500;
+    color: #cbd5e1 !important;
+    margin-left: 8px;
+    transition: 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: #60a5fa !important;
+}
+
+
+/* =========================
+   Main Section
+========================= */
+
+main.container {
+    padding-top: 25px;
+    padding-bottom: 50px;
+}
+
+main h1 {
+    font-size: 36px;
+    font-weight: 750;
+    color: #172554;
+    margin-bottom: 10px;
+}
+
+main p {
+    color: #64748b;
+    font-size: 15px;
+}
+
+
+/* =========================
+   Form Card
+========================= */
+
+.card {
+    background: #ffffff;
+    border: 1px solid #e8edf5;
+    border-radius: 18px;
+    padding: 30px !important;
+    box-shadow: 0 12px 35px rgba(30, 41, 59, 0.08) !important;
+    transition: 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 16px 40px rgba(30, 41, 59, 0.12) !important;
+}
+
+
+/* =========================
+   Form Labels
+========================= */
+
+.form-label {
+    font-size: 14px;
+    font-weight: 650;
+    color: #334155;
+    margin-bottom: 9px;
+}
+
+
+/* =========================
+   Input Fields
+========================= */
+
+.form-control {
+    width: 100%;
+    padding: 13px 15px;
+    font-size: 14px;
+    color: #1e293b;
+    background: #f8fafc;
+    border: 1px solid #dbe3ef;
+    border-radius: 9px;
+    transition: all 0.3s ease;
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.form-control:hover {
+    border-color: #94a3b8;
+}
+
+.form-control:focus {
+    background: #ffffff;
+    border-color: #6366f1;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.12);
+    outline: none;
+}
+
+
+/* =========================
+   Textarea
+========================= */
+
+textarea.form-control {
+    min-height: 110px;
+    resize: vertical;
+}
+
+
+/* =========================
+   Buttons
+========================= */
+
+.btn {
+    padding: 13px 20px;
+    font-size: 14px;
+    font-weight: 650;
+    border-radius: 9px;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #4f46e5, #2563eb);
+    box-shadow: 0 5px 14px rgba(79, 70, 229, 0.2);
+}
+
+.btn-primary:hover {
+    background: linear-gradient(135deg, #4338ca, #1d4ed8);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(79, 70, 229, 0.3);
+}
+
+.btn-secondary {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+.btn-secondary:hover {
+    background: #cbd5e1;
+    color: #1e293b;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   Responsive Design
+========================= */
+
+@media (max-width: 768px) {
+
+    main h1 {
+        font-size: 29px;
+    }
+
+    .card {
+        padding: 22px !important;
+    }
+
+    .navbar-brand {
+        font-size: 19px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    main.container {
+        margin-top: 20px !important;
+    }
+
+    main h1 {
+        font-size: 25px;
+    }
+
+    .d-flex.gap-2 {
+        flex-direction: column;
+    }
+
+}
