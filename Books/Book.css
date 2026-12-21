@@ -1,0 +1,56 @@
+
+body {
+    background-color: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: #263b50;
+    font-weight: 700;
+}
+
+.card {
+    border: none;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.card-header {
+    background-color: hsl(235, 79%, 61%);
+    color: white;
+    padding: 15px;
+}
+
+.card-header h5 {
+    margin: 0;
+    font-weight: 600;
+}
+
+.table {
+    text-align: center;
+    vertical-align: middle;
+}
+
+.table thead th {
+    background-color: #263b50;
+    color: white;
+    padding: 14px;
+}
+
+.table tbody td {
+    padding: 12px;
+}
+
+.table tbody tr:hover {
+    background-color: #eef3f8;
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 22px;
+    }
+
+    .table {
+        font-size: 13px;
+    }
+}
