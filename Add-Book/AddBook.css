@@ -8,6 +8,63 @@
     box-sizing: border-box;
 }
 
+
+
+/* Navbar Styling */
+.navbar {
+  background: linear-gradient(135deg, #172554, #1e40af) !important;
+  padding: 15px 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/* Navbar Links */
+.navbar .navbar-nav .nav-link {
+  color: #d1d5db !important;
+  font-size: 15px;
+  font-weight: 500;
+  padding: 10px 14px !important;
+  margin: 0 3px;
+  border-radius: 6px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.navbar .navbar-nav .nav-link:hover {
+  background: #343a40;
+  color: #ffffff !important;
+}
+
+/* Active Link */
+/* .navbar .navbar-nav .nav-link.active {
+  background: #0d6efd;
+  color: #ffffff !important;
+  font-weight: 600;
+} */
+
+/* Navbar Brand */
+.navbar-brand {
+  color: #ffffff !important;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+/* Mobile Toggler */
+.navbar-toggler {
+  border-color: #adb5bd;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 991px) {
+  .navbar .navbar-nav .nav-link {
+    margin: 4px 0;
+    padding: 10px 12px !important;
+  }
+}
+
 body {
     background: #eef2f7;
     font-family: 'Segoe UI', Arial, sans-serif;

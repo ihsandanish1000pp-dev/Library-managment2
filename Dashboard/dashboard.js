@@ -3,7 +3,6 @@
 // Get data from LocalStorage
 let members = JSON.parse(localStorage.getItem("members")) || [];
 let books = JSON.parse(localStorage.getItem("books")) || [];
-
 let issuedBooks = JSON.parse(localStorage.getItem("issuedBooks")) || [];
 
 let TotalBooks = books.length;
@@ -26,22 +25,22 @@ if (availableBooks > 0) {
   document.getElementById("Books-Status").textContent = " No Books  available";
 }
 
-// if (issuedBooks.length > 0) {
-//   issueBooks.forEach(function (item, index) {
-//     recentActivitiesBody.innerHTML += `
-//             <tr>
-//                 <td>${index + 1}</td>
-//                 <td>${item.bookName}</td>
-//                 <td>${item.memberName}</td>
-//                 <td>${item.issueDate}</td>
-//                 <td>${item.returnDate}</td>
-//                 <td>${item.status}</td>
-//             </tr>
-//         `;
-//   });
-// }
+let recentActivitiesBody = document.getElementById("recentActivitiesBody");
 
-
+if (issuedBooks.length > 0) {
+  issuedBooks.forEach(function (item, index) {
+    recentActivitiesBody.innerHTML += `
+            <tr>
+                <td>${index + 1}</td>
+                <td>${item.bookName}</td>
+                <td>${item.memberName}</td>
+                <td>${item.issueDate}</td>
+                <td>${item.returnDate}</td>
+                 <td>${item.status}</td>
+            </tr>
+        `;
+  });
+}
 
 // Get Recent Books Table
 let recentBooksBody = document.getElementById("recentBooksBody");
@@ -59,6 +58,7 @@ if (books.length > 0) {
         <td>${item.category}</td>
         <td>${item.isbn}</td>
         <td>${item.quantity}</td>
+     
       </tr>
     `;
   });
@@ -70,32 +70,32 @@ if (books.length > 0) {
   `;
 }
 
-let recentActivitiesBody = document.getElementById("recentActivitiesBody");
+// let recentActivitiesBody = document.getElementById("recentActivitiesBody");
 
-if (issuedBooks.length > 0) {
-  recentActivitiesBody.innerHTML = "";
+// if (issuedBooks.length > 0) {
+//   recentActivitiesBody.innerHTML = "";
 
-  issuedBooks.forEach(function (item, index) {
-    recentActivitiesBody.innerHTML += `
-      <tr>
-        <td>${index + 1}</td>
-        <td>${item.bookName}</td>
-        <td>${item.memberName}</td>
-        <td>${item.issueDate}</td>
-        <td>${item.returnDate}</td>
-        <td>${item.status}</td>
-      </tr>
-    `;
-  });
-} else {
-  recentActivitiesBody.innerHTML = `
-    <tr>
-      <td colspan="6" class="text-center">
-        No activities available
-      </td>
-    </tr>
-  `;
-}
+//   issuedBooks.forEach(function (item, index) {
+//     recentActivitiesBody.innerHTML += `
+//       <tr>
+//         <td>${index + 1}</td>
+//         <td>${item.bookName}</td>
+//         <td>${item.memberName}</td>
+//         <td>${item.issueDate}</td>
+//         <td>${item.returnDate}</td>
+//         <td>${item.status}</td>
+//       </tr>
+//     `;
+//   });
+// } else {
+//   recentActivitiesBody.innerHTML = `
+//     <tr>
+//       <td colspan="6" class="text-center">
+//         No activities available
+//       </td>
+//     </tr>
+//   `;
+// }
 
 document.getElementById("totalBooks").textContent = TotalBooks;
 document.getElementById("issuedBooks").textContent = issueBooks;
